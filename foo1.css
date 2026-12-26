@@ -1,0 +1,27 @@
+#foodMenu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.food-card {
+    width: 180px;
+    padding: 15px;
+    background: #f1f5f9;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.food-card button {
+    background: blue;
+    color: white;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+#cart, #bill {
+    margin: 15px 0;
+    padding: 10px;
+}
