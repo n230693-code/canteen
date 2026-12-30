@@ -3,422 +3,59 @@
     <head>
         <title>Food Store</title>
         <link rel="stylesheet" href="foo1.css">
+        <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+        <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+        <script src="https://unpkg.com/typewriter-effect@2.21.0/dist/core.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
         <script src="food.js" defer></script>
         
     </head>
     <style>
-        body{
-            background:conic-gradient(rgb(128, 0, 0));
-        }
-        .wel{
-            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-            color:rgb(137, 139, 0);
-            text-align:center;
-        }
-        .nav{
-            display:flex;
-            gap:20px;
-        }
-        nav a{
-            border: 3px solid rgb(184, 161, 11);
-            padding:10px 20px;
-            border-radius:17px;
-            color:rgb(128, 0, 0);
-            background-color:rgb(184, 161, 11) ;
-            font-size:17px;
-            text-decoration: none;
-
-
-        }
-        .vr{
-            color:rgb(184, 161, 11);
-        }
+        
     </style>
     <body>
-        <h1 class="wel">WELCOME TO OUR CAMPUS CANTEEN</h1>
-        <nav class="nav">
-            <a href="#home"><pre>Home</pre></a>
-            <a href="#variable"><pre>Variable and Scope</pre></a>
-            <a href="#function"><pre>Function</pre></a>
-            <a href="#event"><pre>Events</pre></a>
-            <a href="#trigger"><pre>Event Trigger</pre></a>
-            <a href="#pop"><pre>Popup Boxes</pre></a>
-            <a href="#food"><pre>Food Menu & Cart</pre></a>
-        </nav>
         <section id="home">
-            <h1 style="color:rgb(184, 161, 11)">HOME:</h1>
-            <hr>
-            <h2 style="color:rgb(11, 173, 184);text-align:center;font-size:3rem">Welcome To JavaScript Interactive Learning</h2>
-            <h3 style="color:rgb(11, 184, 11);font-size:24px"><pre>** Learn Java Script Through Practical Demonstration</pre></h3>
-            <P style="color:rgb(11, 184, 109)"><pre style="color:rgb(11, 184, 109);font-size:15px">* Welcome to our JavaScript Interactive Learning Website! This project is designed to help students understand the fundamental concepts 
-
-of JavaScript through simple explanations, coding examples, and interactive demonstrations.
-
-* JavaScript is a powerful programming language used to make websites dynamic, interactive, and user-friendly.</pre></P>
-           <h2 ><pre style="color:rgb(11, 184, 11);font-size:24px">About This Project:</pre></h2>
-           <p><pre style="color:rgb(11, 184, 109);font-size:15px;">The main objective of this project is to demonstrate important JavaScript concepts through seven interactive sections. Each section explains 
-            
-a particular concept and  provides practical examples to improve programming knowledge.</pre></p>
-        </section>
-        <hr>
-        <section id="variable">
-          <h1 style="color:rgb(184, 161, 11)">VARIABLE&SCOPE:</h1> 
-          <hr>
-            <h2 style="color:rgb(11, 184, 11);font-size:35px">var:</h2>
-            <ul class="vr" style="color:rgb(11, 184, 109)">
-            <li><h3>Function &nbsp;&nbsp; scope</h3></li>
-            <li><h3>Reassignable</h3></li>
-            <li><h3>Hoisting(undefined)</h3></li>
-            <li><pre>EX: var x=10;</pre></li>
-            </ul>
-            <br>
-            <h2 style="color:rgb(11, 184, 11);font-size:35px">let:</h2>
-            <ul class="vr" style="color:rgb(11, 184, 109)">
-            <li><h3>block &nbsp;&nbsp; scope</h3></li>
-            <li><h3>Reassignable</h3></li>
-            <li><h3><pre>Temporal Dead Zone</pre></h3></li>
-            <li><pre>EX: let x=10;</pre></li>
-            </ul>
-            <br>
-            <h2 style="color:rgb(11, 184, 11);font-size:35px">const:</h2>
-            <ul class="vr" style="color:rgb(11, 184, 109)">
-            <li><h3>Block &nbsp;&nbsp; scope</h3></li>
-            <li><h3>cannot &nbsp;&nbsp; reassign</h3></li>
-            <li><h3>Immutable</h3></li>
-            <li><pre>EX: const x=10;</pre></li>
-            </ul>
-            <hr>
-
-        </section>
-        <section id="function">
-            <h1 style="color:rgb(184, 161, 11)">FUNCTION:</h1>
-            <hr>
-            <h2 style="color:rgb(11, 173, 184);font-size:30px;">Introduction To Functions:</h2>
-            <p><pre style="color:rgb(11, 184, 135);font-size:15px">A Function in javascript is a reusable block of code design to perform a particular task.
-
-We can write function once and execute it whenever required.function help reduce code repetition and make programs easier to understand and maintain.
-            <p><pre style="color:rgb(184, 161, 11)">SYNTAX:
-                function functionName(){
-                    //statements
-                }
-                functionName();
-            </pre></p>
-            </pre></p>
-            <h1 style="color:rgb(11, 173, 184)">TYPES &nbsp;&nbsp;OF &nbsp;&nbsp;FUNCTION:</h1>
-            <h2 style="color:rgb(11, 184, 11)">Function Declaration:</h2>
-            <P><pre style="color:rgb(184, 161, 11)">A funtcion declaration is a normal way of defining  a function using the function keyword and a function name.
-
-             EX:
-
-             function greet(){
-                return "Hello student";
-             }
-
-             output: Hello student
-            </pre></P>
-            <h2 style="color:rgb(11, 184, 11)">FUNCTION &nbsp;&nbsp;EXPRESSION</h2>
-            <p><pre style="color:rgba(11, 184, 181, 0.818)"> A function expression is a function stored inside a variable.
-
-                EX:
-
-                const add=function(a,b){
-                    return a+b;
-                };
-                add(10,20);
-
-                output: 30
-            </pre></p>
-            <h2 style="color:rgb(11, 184, 11)">ARROW&nbsp;&nbsp;FUNCTION</h2>
-            <P><PRE style="color:rgb(184, 161, 11)">An arrow function is a shorted way of writing a function using the => symbol
-
-                EX:
-
-                const multiply=(a,b)=>{
-                    return a*b;
-                };
-                multiply(5,4);
-
-                Output: 20
-            </PRE></P>
-           <h2 style="color:rgb(11, 184, 11)">ANONYMOUS&nbsp;&nbsp;FUNCTION</h2> 
-           <P><pre style="color:rgba(11, 184, 181, 0.818)">An anonymous function is a function without a name.it is often used as a callback or assign to a variable
-
-            EX:
-
-            setTimeout(function(){
-                console.log("welcome!");},1000);
-        
-                output: welcome(after one second)
-           </pre></P>
-           <h2 style="color:rgb(11, 184, 11)">IMMEDIATELY&nbsp;&nbsp;INVOKED&nbsp;&nbsp;FUNCTION&nbsp;&nbsp;EXPRESSION</h2>
-           <P><PRE style="color:rgb(184, 161, 11)">An IIFE is a function that excutes immediately after it is defined.
-
-            EX:
-
-            (function(){
-                console.log("Function executed!");
-            })();
-
-            output: Function executed!
-           </PRE></P>
-        </section>
-        <hr>
-        <section id="event">
-            <h1 style="color:rgb(184, 161, 11)">EVENTS:</h1>
-            <hr>
-            <h2 style="color:rgb(11, 173, 184)">DEFINITION:</h2>
-            <P style="color:rgb(11, 184, 11)">JavaScript events are actions or occurrences detected by the browser, such as mouse clicks, keyboard input, form submission and changes in HTML elements. JavaScript responds to these events by executing appropriate functions.</P>
-            <h1 style="color:rgb(11, 184, 135);">MOUSE EVENTS:</h1>
-            <div style="color:rgb(60, 184, 11);">
-            <h3>click</h3>
-            <H3>dblclick-double click</H3>
-            <H3>mouseover</H3>
-            <h3>mouseout</h3>
-            <h3>mousedown</h3>
-            <h3>mouseup</h3>
-            <h3>mousemove</h3>
-            </div>
-            <h2 style="color:rgb(164, 11, 184)">Intract with the button:</h2>
-            <button id="btn">Click Me</button>
-<p id="result"></p>
-<h1 style="color:rgb(11, 184, 135);">KEYBOARD EVENTS:</h1>
-            <div style="color:rgb(60, 184, 11);">
-            <h3>keydown</h3>
-            <H3>keyup</H3>
-             <h2 style="color:rgb(164, 11, 184)">Intract with the field:</h2>
-             <input type="text" id="search" placeholder="Search Food">
-            <h1 style="color:rgb(11, 184, 135);">FORM EVENTS:</h1>
-            <P Style="color:rgb(11, 173, 184)">THOERY:Form events occur when users interact with form elements such as text fields, buttons and selection boxes.</P>
-            <div style="color:rgb(60, 184, 11);">
-            <h3>submit</h3>
-            <H3>input</H3>
-            <H3>change</H3>
-            <h3>focus</h3>
-            <h3>blur</h3>
-            </div>
-            <form id="orderForm">
-    <input type="text" id="name" placeholder="Customer Name">
-    <button type="submit">Place Order</button>
-</form>
-
-<script>
-let form = document.getElementById("orderForm");
-let name = document.getElementById("name");
-
-form.addEventListener("submit", function(event) {
-    event.preventDefault();
-    alert("Order Submitted");
-});
-
-name.addEventListener("focus", function() {
-    name.style.background = "lightyellow";
-});
-
-name.addEventListener("blur", function() {
-    name.style.background = "white";
-});
-
-</script>
-<script>
-let search = document.getElementById("search");
-
-search.addEventListener("keydown", function(event) {
-    console.log(event.key);
-});
-
-search.addEventListener("keyup", function() {
-    console.log("Search Updated");
-});
-</script>
-
-<script>
-let btn = document.getElementById("btn");
-
-btn.addEventListener("click", function() {
-    document.getElementById("result").innerText = "Button Clicked!";
-});
-
-btn.addEventListener("dblclick", function() {
-    document.getElementById("result").innerText = "Double Clicked!";
-});
-
-btn.addEventListener("mouseover", function() {
-    btn.style.background = "green";
-});
-
-btn.addEventListener("mouseout", function() {
-    btn.style.background = "blue";
-});
-
-</script>
-<h1 style="color:rgb(11, 184, 135);">WINDOW AND DOCUMENT EVENTS:</h1>
-            <P Style="color:rgb(11, 173, 184)">THOERY:Window and document events occur when the webpage loads, the browser window changes size or the user scrolls the page.</P>
-            <div style="color:rgb(60, 184, 11);">
-            <h3>load</h3>
-            <H3>DOMContentLoaded</H3>
-            <H3>resize</H3>
-            <h3>scroll</h3>
-            </div>
-            <script>
-window.addEventListener("load", function() {
-    console.log("Page Loaded");
-});
-
-document.addEventListener("DOMContentLoaded", function() {
-    console.log("Application Ready");
-});
-
-window.addEventListener("resize", function() {
-    console.log("Window Resized");
-});
-
-window.addEventListener("scroll", function() {
-    console.log("Page Scrolled");
-});
-</script>    
-        </section>
-        <hr>
-        <section id="trigger">
-            <h1 style="color:rgb(184, 161, 11)">EVENT TRIGGERING:</h1>
-            <HR>
-              <h2 style="color:rgb(11, 173, 184)">DEFINITION:</h2>
-            <P style="color:rgb(11, 184, 11)">Event handling is the process of associating a JavaScript function with an event so that the function executes when that event occurs.</P>
-            <h1 style="color:rgb(11, 184, 135);">INLINE EVENT HANDLING:</h1> 
-            <P style="color:rgb(11, 184, 11)">Theory: Writing an event handler directly inside an HTML element using an event attribute.</P>
-<P style="color:rgb(11, 184, 11)">Use case: Handling a basic button click.</P>
-<button onclick="showMessage()">Click Me</button>
-
-<script>
-function showMessage() {
-    alert("Welcome to Canteen");
-}
-</script>
-<h1 style="color:rgb(11, 184, 135);">DOM EVENT HANDLING:</h1> 
-            <P style="color:rgb(11, 184, 11)">Theory: Assigning a JavaScript function directly to an HTML element's event property.</P>
-<P style="color:rgb(11, 184, 11)">Use case: Handling a button click through javascript.</P>
-<button id="orderBtn">Place Order</button>
-
-<script>
-document.getElementById("orderBtn").onclick = function() {
-    alert("Order Clicked");
-};
-</script>
-<h1 style="color:rgb(11, 184, 135);">addEventListener()</h1> 
-            <P style="color:rgb(11, 184, 11)">Theory:Attaches an event handler to an HTML element without directly modifying its HTML event attributes. It allows multiple event handlers. </P>
-<P style="color:rgb(11, 184, 11)">Use case:Adding food items to the cart.</P>
-<button id="cartBtn">Add to Cart</button>
-
-<script>
-var button = document.getElementById("cartBtn");
-
-button.addEventListener("click", function() {
-    alert("Added to Cart");
-});
-</script>
-
-<h1 style="color:rgb(11, 184, 135);">removeEventListener():</h1> 
-            <P style="color:rgb(11, 184, 11)">Theory:Remove a previous registered event handler from an html </P>
-<P style="color:rgb(11, 184, 11)">Use case:Disabling a button interaction after a particular operation.</P>
-<button id="btn">Click Me</button>
-<button onclick="removeEvent()">Remove Event</button>
-
-<script>
-function showMessage() {
-    alert("Welcome");
-}
-
-let button = document.getElementById("btn");
-
-button.addEventListener("click", showMessage());
-
-function removeEvent() {
-    button.removeEventListener("click", showMessage());
-}
-</script>
-<hr></section>
-        <section id="pop">
-            <h1 style="color:rgb(184, 161, 11)">POP UP BOXES:</h1>
-            <HR>
-              <h2 style="color:rgb(11, 173, 184)">DEFINITION:</h2>
-            <P style="color:rgb(11, 184, 11)"> JavaScript popup boxes are browser dialog boxes used to display messages, get confirmation from users and collect information. They help websites communicate with users through simple interactive messages.</P>
-            <h1 style="color:rgb(11, 184, 135);">alert box:</h1>
-            <P style="color:rgb(11, 184, 11)">Theory:The alert() method displays a message with an OK button. It is used to provide information or notifications to users.</P> 
-                <button onclick="showAlert()">Show Alert</button>
-
-<script>
-function showAlert() {
-    alert("Order Placed Successfully!");
-}
-</script>
-            <h1 style="color:rgb(11, 184, 135);">CONFIRM box:</h1>
-            <P style="color:rgb(11, 184, 11)">Theory:The confirm() method displays a message with OK and Cancel buttons. It returns true when the user clicks OK and false when the user clicks Cancel.</P> 
-            <button onclick="confirmOrder()">Confirm Order</button>
-
-<script>
-function confirmOrder() {
-    let result = confirm("Do you want to place your order?");
-
-    if (result) {
-        alert("Order Confirmed!");
-    } else {
-        alert("Order Cancelled!");
-    }
-}
-</script>
-            <h1 style="color:rgb(11, 184, 135);">PROMPT box:</h1>
-            <P style="color:rgb(11, 184, 11)">Theory:The prompt() method displays a dialog box that asks the user to enter information. It returns the entered value as a string or null if the user cancels. </P> 
-        <button onclick="getName()">Enter Your Name</button>
-
-<script>
-function getName() {
-    let name = prompt("Enter your name:");
-
-    if (name != null && name.trim() != "") {
-        alert("Welcome " + name);
-    } else {
-        alert("Please enter your name");
-    }
-}
-</script>
+            <div id="particles-js"></div>
+        <h1 class="wel">WELCOME TO OUR CAMPUS CANTEEN</h1>
+        <h2 id="typing"></h2>
         </section>
         <HR>
         <section id="food">
             <h1 style="color:rgb(184, 161, 11)">FOOD:</h1>
             <HR>
                 <section id="food">
-    <h2>Campus Canteen - Food Menu</h2>
+    <h2 style="color:rgb(255, 0, 153);font-size:50px;" id="camp">Campus Canteen - Food Menu</h2>
 
     <p>Select your favourite food items and add them to your cart.</p>
 
-    <div id="foodMenu">
-        <div class="food-card">
-            <h3>Veg Fried Rice</h3>
+    <div class="food-container">
+        <div class="food-card" data-tilt data-aos="fade-up">
+            <img src="image/WhatsApp Image 2026-12-23 at 10.48.02 AM(1).jpeg" width="180" height="300">
+            <h3>Noodles</h3>
             <p>Price: ₹80</p>
             <button onclick="addToCart(0)">Add to Cart</button>
         </div>
 
-        <div class="food-card">
+        <div class="food-card" data-tilt data-aos="zomm-in">
+            <img src="image/WhatsApp Image 2026-12-23 at 10.48.00 AM.jpeg" width="180" height="300">
             <h3>Chicken Biryani</h3>
             <p>Price: ₹150</p>
             <button onclick="addToCart(1)">Add to Cart</button>
         </div>
 
-        <div class="food-card">
+        <div class="food-card" data-tilt>
+            <img src="image/WhatsApp Image 2026-12-23 at 10.48.01 AM.jpeg" width="180" height="300">
             <h3>Masala Dosa</h3>
             <p>Price: ₹60</p>
             <button onclick="addToCart(2)">Add to Cart</button>
         </div>
 
-        <div class="food-card">
+        <div class="food-card" data-tilt>
+            <img src="image/WhatsApp Image 2026-12-23 at 10.47.59 AM(2).jpeg" width="180" height="300">
             <h3>Sandwich</h3>
             <p>Price: ₹50</p>
             <button onclick="addToCart(3)">Add to Cart</button>
-        </div>
-
-        <div class="food-card">
-            <h3>Fresh Juice</h3>
-            <p>Price: ₹40</p>
-            <button onclick="addToCart(4)">Add to Cart</button>
         </div>
     </div>
 
@@ -429,21 +66,6 @@ function getName() {
     <div id="bill"></div>
 
     <button onclick="placeOrder()">Place Order</button>
-     <!--<div>
-        <img src="image/WhatsApp Image 2026-12-23 at 10.47.58 AM.jpeg" width="300" height="350">
-        <h3></h3>
-        <img src="image/WhatsApp Image 2026-12-23 at 10.47.59 AM.jpeg" width="300" height="350">
-        <img src="image/WhatsApp Image 2026-12-23 at 10.47.59 AM(1).jpeg" width="300" height="350">
-        <img src="image/WhatsApp Image 2026-12-23 at 10.47.59 AM(2).jpeg" width="300" height="350">
-        <img src="image/WhatsApp Image 2026-12-23 at 10.48.00 AM.jpeg" width="300" height="350">
-        <img src="image/WhatsApp Image 2026-12-23 at 10.48.00 AM(1).jpeg" width="300" height="350">
-        <img src="image/WhatsApp Image 2026-12-23 at 10.48.00 AM(2).jpeg" width="300" height="350">
-        <img src="image/WhatsApp Image 2026-12-23 at 10.48.01 AM.jpeg" width="300" height="350">
-        <img src="image/WhatsApp Image 2026-12-23 at 10.48.01 AM(1).jpeg" width="300" height="350">
-        <img src="image/WhatsApp Image 2026-12-23 at 10.48.01 AM(2).jpeg" width="300" height="350">
-        <img src="image/WhatsApp Image 2026-12-23 at 10.48.02 AM.jpeg" width="300" height="350">
-        <img src="image/WhatsApp Image 2026-12-23 at 10.48.02 AM(1).jpeg" width="300" height="350">
-     </div> -->
      </section>
     </body>
 </html>

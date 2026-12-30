@@ -1,10 +1,10 @@
 // Food Items
 const foods = [
-    {name: "Veg Fried Rice", price: 80},
+    {name: "Noodles", price: 80},
     {name: "Chicken Biryani", price: 150},
     {name: "Masala Dosa", price: 60},
     {name: "Sandwich", price: 50},
-    {name: "Fresh Juice", price: 40}
+    {name: "burger", price: 40}
 ];
 
 let cart = [];
@@ -119,3 +119,127 @@ function placeOrder() {
         }
     }
 }
+var app = document.getElementById("typing");
+
+var typewriter = new Typewriter(app, {
+    loop: true,
+    delay: 50
+});
+
+typewriter
+    .typeString("Welcome to Campus Canteen!")
+    .pauseFor(1000)
+    .deleteAll()
+    .typeString("Order Your Delicious Food!")
+    .pauseFor(1000)
+    .deleteAll()
+    .typeString("Fresh Food,Enjoy your Food!")
+    .pauseFor(1000)
+    .deleteAll()
+    .start();
+var appp = document.getElementById("camp");
+
+var typewriter = new Typewriter(appp, {
+    loop: true,
+    delay: 50
+});
+typewriter
+    .typeString("Campus Canteen - Food Menu!")
+    .pauseFor(1000)
+    .deleteAll()
+    .start();
+//particles.js
+particlesJS("particles-js", {
+
+    particles: {
+
+        number: {
+            value: 50
+        },
+
+        color: {
+            value: "#ffffff"
+        },
+
+        shape: {
+            type: "circle"
+        },
+
+        opacity: {
+            value: 0.1
+        },
+
+        size: {
+            value: 50
+        },
+
+        line_linked: {
+            enable: false,
+            distance: 150,
+            color: "rgb(255, 255, 255)",
+            opacity: 0.9,
+            width: 1
+        },
+
+        move: {
+            enable: true,
+            speed: 10
+        }
+    },
+
+    interactivity: {
+
+        events: {
+            onhover: {
+                enable: true,
+                mode: "repulse"
+            },
+
+            onclick: {
+                enable: true,
+                mode: "push"
+            }
+        }
+
+    }
+
+});
+//gsap
+document.querySelectorAll(".food-card").forEach(function(card) {
+
+    let image = card.querySelector("img");
+
+    card.addEventListener("mouseenter", function() {
+
+        gsap.to(image, {
+            y: -60,
+            scale: 1.15,
+            rotation: 5,
+            duration: 0.5,
+            ease: "back.out(2)"
+        });
+
+    });
+
+    card.addEventListener("mouseleave", function() {
+
+        gsap.to(image, {
+            y: 0,
+            scale: 1,
+            rotation: 0,
+            duration: 0.5,
+            ease: "elastic.out(1,0.3)"
+        });
+
+    });
+
+});
+window.addEventListener("load",function(){
+AOS.init({
+    duration:1000,
+    delay:200,
+    once:true,
+    offset:100
+});
+AOS.refresh();
+});
